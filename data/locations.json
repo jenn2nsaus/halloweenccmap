@@ -126,5 +126,22 @@
     "lat": -33.5093782,
     "lng": 151.330704,
     "submittedAt": "2026-12-30T00:25:40.697Z"
+  },
+  {
+    "id": "my9efnhh5sph",
+    "name": "Trick-or-Trafalgar",
+    "address": "8 Trafalgar Avenue, Woy Woy, New South Wales, 2256, Australia",
+    "hours": "5:00 PM - 9:00 PM",
+    "treats": "Chocolate candy,Non-chocolate candy,Lollipops or hard candy,Non-food items (stickers, toys, etc.)",
+    "allergens": [
+      "GF",
+      "NF",
+      "SF",
+      "YF"
+    ],
+    "description": "Come on down and get spooked!  Trick-or-Trafalgar is the #1 popular spot to hang out this Halloween.  And Woolies is just down the street, so if we run out of lollies, it's a hop, skip, and a jump to keep the party going!",
+    "lat": -33.5011956,
+    "lng": 151.3254026,
+    "submittedAt": "2026-12-30T00:30:50.021Z"
   }
 ]
